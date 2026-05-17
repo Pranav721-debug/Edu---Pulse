@@ -1,0 +1,57 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f7ff;
+  text-align: center;
+}
+
+h1 {
+  margin-top: 20px;
+}
+
+.tagline {
+  color: #555;
+}
+
+#chatbox {
+  width: 70%;
+  height: 300px;
+  margin: 20px auto;
+  background: white;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  padding: 15px;
+  overflow-y: auto;
+  text-align: left;
+}
+
+.user {
+  color: #1a73e8;
+}
+
+.bot {
+  color: #0b8043;
+}
+
+.input-area {
+  margin-top: 10px;
+}
+
+input {
+  width: 60%;
+  padding: 10px;
+  font-size: 16px;
+}
+
+button {
+  padding: 10px;
+  margin: 5px;
+}
+
+#analysisBox {
+  width: 40%;
+  margin: auto;
+  background: white;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 10px;
+}
